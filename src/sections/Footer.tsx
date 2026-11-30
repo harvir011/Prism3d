@@ -1,0 +1,4 @@
+import { ArrowUpRight, ArrowUp } from 'lucide-react'
+export default function Footer() {
+  return <footer className="footer"><div className="footer-orb"/><div className="eyebrow">END OF TRANSMISSION / BEGIN AGAIN</div><h2>STAY<br/><em>COLORFUL.</em></h2><div className="footer-bottom"><a className="brand" href="#top"><span className="brand-mark">✳</span> PRISM<span className="brand-dot">.</span></a><p>An interactive playground for curious minds.<br/>Made of pixels, possibilities and a little bit of magic.</p><div className="footer-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB <ArrowUpRight size={14}/></a><a href="#top">BACK TO TOP <ArrowUp size={14}/></a></div></div><div className="copyright">© 2026 PRISM DIGITAL PLAYGROUND <span>REALITY IS BETTER IN EVERY COLOR.</span></div></footer>
+}
